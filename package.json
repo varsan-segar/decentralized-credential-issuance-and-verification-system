@@ -1,0 +1,29 @@
+{
+  "name": "blockchain-technologies-project",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network baseSepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "6.1.0",
+    "autoprefixer": "^10.4.21",
+    "dotenv": "^16.4.5",
+    "hardhat": "2.26.3",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.16"
+  },
+  "dependencies": {
+    "@headlessui/react": "^2.2.9",
+    "@heroicons/react": "^2.2.0",
+    "@openzeppelin/contracts": "^4.9.3",
+    "@pinata/sdk": "^2.1.0",
+    "@rainbow-me/rainbowkit": "^2.2.9",
+    "ethers": "^6.15.0",
+    "formidable": "^3.5.4",
+    "viem": "^2.38.4",
+    "wagmi": "^2.18.2"
+  }
+}
